@@ -43,3 +43,4 @@ Every change should be:
 ## Contributing
 
 1. No one will be contributing except me.
+2. This is me fixing issue 1. 
