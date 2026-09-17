@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Jupyter Notebook checkpoints
+data/
+models/
+api/
+loadtest/
+.ipynb_checkpoints/
