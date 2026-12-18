@@ -14,4 +14,6 @@ data/
 models/
 api/
 loadtest/
+mlruns/
+.env
 .ipynb_checkpoints/
